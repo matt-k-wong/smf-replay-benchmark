@@ -1,6 +1,6 @@
-# Firmware-independent SMF replay
+# SMF Synthetic Replay Harness
 
-The experiment asks whether a detector can localize a weak nonferrous target beside iron at a fixed false-dig budget. It also tests whether a conservative ground tracker improves over a fixed reference when the rest of the original candidate is identical. All data here is synthetic.
+This benchmark evaluates whether a causal five-tone detector can localize a weak nonferrous target beside iron under a fixed 10% false-dig budget, and compares a fixed ground reference against a conservative ground tracker on identical synthetic sweeps.
 
 ## Run
 

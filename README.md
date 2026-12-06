@@ -1,19 +1,33 @@
 # SMF Replay Benchmark
 
+[![CI](https://github.com/matt-k-wong/smf-replay-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/matt-k-wong/smf-replay-benchmark/actions/workflows/ci.yml)
+
 A signal-processing and physics workbench for **simultaneous multi-frequency (SMF) metal detection**.
 
-This repository combines a quasi-static electromagnetism reference, a zero-dependency Python 3 replay harness for synthetic five-tone detector sweeps, measured coin/key polarizability spectra, and evaluation scripts for the public Manchester five-frequency buried-object archive (MIS2019). Every experiment scores detection and localization under an explicit, frozen false-dig budget.
+I built this out of curiosity about how modern multi-frequency metal detectors actually work under the hood—specifically the physics of quasi-static induction, mineralized soil cancellation, and how hard it is to separate a weak nonferrous coin sitting next to iron without digging endless false signals. Rather than treating it as black-box lore, this repo puts the EM theory, a zero-dependency synthetic replay harness, measured coin/key polarizability spectra, and evaluations on a public five-frequency buried-object archive in one reproducible place.
+
+## Visual Overview
+
+![Measured Magnetic Polarizability Spectra](docs/figures/measured-spectra.svg)
+
+![Synthetic 5-Tone Replay Trace](docs/figures/replay-trace.svg)
+
+*(Both figures are generated directly from repo data and replay runs via [`docs/generate_figures.py`](docs/generate_figures.py).)*
 
 ## Quick Start
 
-The synthetic benchmark and ablation scripts require only **Python 3** (no external packages, network access, or compiler):
+The synthetic benchmark, ablations, and unit tests require only **Python 3** (no external packages, network access, or compiler):
 
 ```sh
+# Run unit tests (determinism, quartet additivity, causality, scoring rules, CSV integrity)
+python3 -B -m unittest discover -s tests -v
+
+# Run the core five-tone replay benchmark
 cd replay
 python3 -B benchmark.py
 ```
 
-Other `python3 -B *.py` experiments in [`replay/`](replay/) run from the same directory.
+Other `python3 -B *.py` experiments in [`replay/`](replay/) run from that same directory.
 
 The measured buried-object scripts (`mis2019.py`, `mis_adaptive.py`, `mis_material.py`, `mis_mixture.py`) require `numpy`, `h5py`, and the [IEEE DataPort MIS2019 archive](https://ieee-dataport.org/open-access/magnetic-induction-spectroscopy-data-buried-objects) (not included; pass the zip path on the command line):
 
@@ -30,6 +44,7 @@ python3 -B mis2019.py /path/to/MIS2019.zip
   - **Synthetic diagnostics & ablations**: Alternate scene generator and iron flanks ([`iron-flanks.md`](replay/iron-flanks.md)), coil-height side information ([`height-replay.md`](replay/height-replay.md)), return-sweep confirmation ([`direction-replay.md`](replay/direction-replay.md)), learned ground/lift rejection ([`lift-rejection.md`](replay/lift-rejection.md)), identifiability ([`identifiability.md`](replay/identifiability.md)), and ground-suppression tradeoffs ([`no-hardware.md`](replay/no-hardware.md)).
   - **Measured spectra & buried-object sweeps**: Measured coin/key spectral replay ([`measured-spectra.md`](replay/measured-spectra.md)) and four evaluations on the 1,669-sweep Manchester five-frequency archive ([`mis2019.md`](replay/mis2019.md), [`mis-adaptive.md`](replay/mis-adaptive.md), [`mis-material.md`](replay/mis-material.md), [`mis-mixture.md`](replay/mis-mixture.md)).
 - **[`data/`](data/)** — [`object-spectra.csv`](data/object-spectra.csv), a numeric transcription of measured complex magnetic polarizability tensor eigenvalues across 28 frequencies for 12 coins and 4 keys, with full attribution in [`data/README.md`](data/README.md).
+- **[`tests/`](tests/)** — Zero-dependency `unittest` suite verifying determinism, quartet additivity, causal prefix invariance, scoring rules, positive-control reproducibility, and dataset SHA-256 integrity.
 
 ## Key Findings
 

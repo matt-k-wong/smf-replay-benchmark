@@ -1,0 +1,73 @@
+981 hobby/ground scans plus 108 bearing scans; whole-pass maximum after 430 samples
+Entire-soil holdout. Separate 10% calibration caps for empty ground and rock/wood.
+Ball bearing is an extra negative probe outside the calibration objective.
+
+quadrature
+  Coop   empty 0/62, clutter 2/162, objects 109/109, 10cm objects 36/36, bearing 34/36
+  Rocky  empty 21/50, clutter 110/148, objects 116/116, 10cm objects 38/38, bearing 36/36
+  UnCoop empty 3/62, clutter 6/162, objects 110/110, 10cm objects 38/38, bearing 36/36
+  total  false 142/646, objects 335/335, bearing 106/108
+
+persistent quadrature
+  Coop   empty 0/62, clutter 1/162, objects 109/109, 10cm objects 36/36, bearing 34/36
+  Rocky  empty 22/50, clutter 112/148, objects 116/116, 10cm objects 38/38, bearing 36/36
+  UnCoop empty 3/62, clutter 6/162, objects 110/110, 10cm objects 38/38, bearing 36/36
+  total  false 144/646, objects 335/335, bearing 106/108
+
+negative coherence
+  Coop   empty 0/62, clutter 3/162, objects 105/109, 10cm objects 32/36, bearing 36/36
+  Rocky  empty 15/50, clutter 61/148, objects 116/116, 10cm objects 38/38, bearing 36/36
+  UnCoop empty 5/62, clutter 9/162, objects 110/110, 10cm objects 38/38, bearing 36/36
+  total  false 93/646, objects 331/335, bearing 108/108
+
+local adaptation
+  Coop   empty 0/62, clutter 2/162, objects 53/109, 10cm objects 4/36, bearing 16/36
+  Rocky  empty 15/50, clutter 27/148, objects 88/116, 10cm objects 28/38, bearing 28/36
+  UnCoop empty 5/62, clutter 16/162, objects 80/110, 10cm objects 25/38, bearing 28/36
+  total  false 65/646, objects 221/335, bearing 72/108
+
+ground-motion ratio
+  Coop   empty 0/62, clutter 1/162, objects 109/109, 10cm objects 36/36, bearing 34/36
+  Rocky  empty 2/50, clutter 29/148, objects 116/116, 10cm objects 38/38, bearing 36/36
+  UnCoop empty 19/62, clutter 34/162, objects 109/110, 10cm objects 37/38, bearing 36/36
+  total  false 85/646, objects 334/335, bearing 106/108
+
+adaptive negative coherence
+  Coop   empty 1/62, clutter 3/162, objects 66/109, 10cm objects 10/36, bearing 18/36
+  Rocky  empty 9/50, clutter 15/148, objects 95/116, 10cm objects 30/38, bearing 32/36
+  UnCoop empty 8/62, clutter 27/162, objects 96/110, 10cm objects 38/38, bearing 35/36
+  total  false 63/646, objects 257/335, bearing 85/108
+
+981 hobby/ground scans plus 108 bearing scans; whole-pass maximum after 430 samples
+Entire-soil holdout. Separate 10% calibration caps for empty ground and rock/wood.
+Ball bearing has its own 10% calibration cap.
+
+quadrature
+  Coop   empty 0/62, clutter 0/162, objects 24/109, 10cm objects 0/36, bearing 2/36
+  Rocky  empty 0/50, clutter 0/148, objects 32/116, 10cm objects 0/38, bearing 0/36
+  UnCoop empty 0/62, clutter 0/162, objects 18/110, 10cm objects 0/38, bearing 7/36
+  total  false 0/646, objects 74/335, bearing 9/108
+
+negative coherence
+  Coop   empty 0/62, clutter 0/162, objects 25/109, 10cm objects 0/36, bearing 2/36
+  Rocky  empty 0/50, clutter 0/148, objects 18/116, 10cm objects 0/38, bearing 0/36
+  UnCoop empty 0/62, clutter 0/162, objects 15/110, 10cm objects 0/38, bearing 7/36
+  total  false 0/646, objects 58/335, bearing 9/108
+
+ground-motion ratio
+  Coop   empty 0/62, clutter 0/162, objects 76/109, 10cm objects 3/36, bearing 1/36
+  Rocky  empty 0/50, clutter 0/148, objects 81/116, 10cm objects 8/38, bearing 12/36
+  UnCoop empty 0/62, clutter 0/162, objects 28/110, 10cm objects 0/38, bearing 5/36
+  total  false 0/646, objects 185/335, bearing 18/108
+
+Ground-motion ratio plus bearing spectral veto; hobby objects absent from fitting
+  quadrature shape
+    Coop   ground/clutter 0/224, objects 0/109, 10cm objects 0/36, bearing 0/36
+    Rocky  ground/clutter 4/198, objects 12/116, 10cm objects 5/38, bearing 4/36
+    UnCoop ground/clutter 36/224, objects 4/110, 10cm objects 3/38, bearing 0/36
+    total  ground/clutter 40/646, objects 16/335, bearing 4/108
+  complex shape
+    Coop   ground/clutter 0/224, objects 0/109, 10cm objects 0/36, bearing 0/36
+    Rocky  ground/clutter 0/198, objects 8/116, 10cm objects 0/38, bearing 0/36
+    UnCoop ground/clutter 5/224, objects 13/110, 10cm objects 11/38, bearing 2/36
+    total  ground/clutter 5/646, objects 21/335, bearing 2/108

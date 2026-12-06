@@ -1,0 +1,30 @@
+Counts: soil false / iron false / isolated hits / mixed hits
+Dipole scene generator
+  Median duration of the second sweep: 2.31 s including lead-in.
+ Exact modeled ground removed
+  first sweep alone; calibration 0/64 6/64 0/64 4/64; test 0/64 10/64 2/64 4/64; mixed hits without paired iron call 1/64
+  second same-direction sweep alone; calibration 0/64 6/64 0/64 3/64; test 0/64 9/64 1/64 2/64; mixed hits without paired iron call 0/64
+  second opposite-direction sweep alone; calibration 0/64 6/64 0/64 2/64; test 0/64 3/64 0/64 1/64; mixed hits without paired iron call 0/64
+  same-direction confirmation; calibration 0/64 6/64 0/64 4/64; test 0/64 9/64 1/64 3/64; mixed hits without paired iron call 0/64
+  opposite-direction confirmation; calibration 0/64 6/64 0/64 1/64; test 0/64 7/64 1/64 4/64; mixed hits without paired iron call 1/64
+ Full ground restored
+  first sweep alone; calibration 0/64 6/64 0/64 2/64; test 0/64 8/64 0/64 3/64; mixed hits without paired iron call 1/64
+  second same-direction sweep alone; calibration 0/64 6/64 0/64 3/64; test 0/64 7/64 0/64 1/64; mixed hits without paired iron call 0/64
+  second opposite-direction sweep alone; calibration 0/64 6/64 0/64 2/64; test 0/64 4/64 1/64 1/64; mixed hits without paired iron call 0/64
+  same-direction confirmation; calibration 0/64 6/64 0/64 2/64; test 0/64 7/64 0/64 1/64; mixed hits without paired iron call 0/64
+  opposite-direction confirmation; calibration 0/64 6/64 0/64 1/64; test 0/64 6/64 1/64 4/64; mixed hits without paired iron call 1/64
+
+Gaussian-envelope scene generator
+  Median duration of the second sweep: 2.25 s including lead-in.
+ Exact modeled ground removed
+  first sweep alone; calibration 0/48 4/48 0/48 0/48; test 0/48 6/48 0/48 0/48; mixed hits without paired iron call 0/48
+  second same-direction sweep alone; calibration 0/48 4/48 0/48 0/48; test 0/48 5/48 0/48 0/48; mixed hits without paired iron call 0/48
+  second opposite-direction sweep alone; calibration 0/48 4/48 0/48 0/48; test 0/48 5/48 0/48 0/48; mixed hits without paired iron call 0/48
+  same-direction confirmation; calibration 0/48 4/48 0/48 0/48; test 0/48 5/48 0/48 0/48; mixed hits without paired iron call 0/48
+  opposite-direction confirmation; calibration 0/48 4/48 0/48 0/48; test 0/48 6/48 0/48 0/48; mixed hits without paired iron call 0/48
+ Full ground restored
+  first sweep alone; calibration 4/48 4/48 1/48 0/48; test 11/48 11/48 3/48 3/48; mixed hits without paired iron call 0/48
+  second same-direction sweep alone; calibration 4/48 4/48 1/48 0/48; test 11/48 11/48 5/48 5/48; mixed hits without paired iron call 0/48
+  second opposite-direction sweep alone; calibration 4/48 4/48 1/48 1/48; test 14/48 14/48 7/48 7/48; mixed hits without paired iron call 0/48
+  same-direction confirmation; calibration 4/48 4/48 1/48 0/48; test 11/48 11/48 4/48 5/48; mixed hits without paired iron call 0/48
+  opposite-direction confirmation; calibration 4/48 4/48 0/48 1/48; test 11/48 11/48 7/48 6/48; mixed hits without paired iron call 0/48

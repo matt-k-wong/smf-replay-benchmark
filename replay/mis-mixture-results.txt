@@ -1,0 +1,72 @@
+331 measured-source hybrid layouts; soil-held-out thresholds
+Scans dropped for X coverage: {'10Cent': 3, 'BallBearing': 1, 'Empty': 3, 'RingPull': 1}
+
+In-phase-scaled quadrature
+
+Threshold includes ground only
+  Coop: 106 layouts, empty false 0, bearing false 106
+     0 cm: localized 65, paired 19, paired sham 6, any sham call 106, isolated 69
+     4 cm: localized 62, paired 39, paired sham 10, any sham call 106, isolated 71
+     8 cm: localized 67, paired 63, paired sham 9, any sham call 106, isolated 56
+    12 cm: localized 20, paired 20, paired sham 6, any sham call 106, isolated 26
+  Rocky: 115 layouts, empty false 38, bearing false 115
+     0 cm: localized 53, paired 31, paired sham 14, any sham call 114, isolated 22
+     4 cm: localized 29, paired 10, paired sham 11, any sham call 115, isolated 14
+     8 cm: localized 14, paired 7, paired sham 8, any sham call 115, isolated 23
+    12 cm: localized 12, paired 12, paired sham 3, any sham call 115, isolated 35
+  UnCoop: 110 layouts, empty false 4, bearing false 107
+     0 cm: localized 48, paired 32, paired sham 11, any sham call 106, isolated 14
+     4 cm: localized 40, paired 25, paired sham 9, any sham call 104, isolated 15
+     8 cm: localized 45, paired 18, paired sham 16, any sham call 107, isolated 10
+    12 cm: localized 30, paired 17, paired sham 9, any sham call 109, isolated 24
+  Combined counts
+     0 cm: localized 166/331, paired 82/331, paired sham 31/331, any sham call 326/331, isolated 105/331
+     4 cm: localized 131/331, paired 74/331, paired sham 30/331, any sham call 325/331, isolated 100/331
+     8 cm: localized 126/331, paired 88/331, paired sham 33/331, any sham call 328/331, isolated 89/331
+    12 cm: localized 62/331, paired 49/331, paired sham 18/331, any sham call 330/331, isolated 85/331
+
+Threshold includes separate ground, bearing and sham caps
+  Coop: 106 layouts, empty false 0, bearing false 0
+     0 cm: localized 43, paired 43, paired sham 0, any sham call 0, isolated 10
+     4 cm: localized 40, paired 40, paired sham 0, any sham call 0, isolated 12
+     8 cm: localized 31, paired 31, paired sham 0, any sham call 0, isolated 10
+    12 cm: localized 3, paired 3, paired sham 0, any sham call 0, isolated 5
+  Rocky: 115 layouts, empty false 0, bearing false 20
+     0 cm: localized 26, paired 25, paired sham 3, any sham call 16, isolated 1
+     4 cm: localized 14, paired 12, paired sham 5, any sham call 19, isolated 1
+     8 cm: localized 10, paired 10, paired sham 1, any sham call 19, isolated 1
+    12 cm: localized 3, paired 3, paired sham 1, any sham call 23, isolated 3
+  UnCoop: 110 layouts, empty false 0, bearing false 9
+     0 cm: localized 33, paired 32, paired sham 2, any sham call 12, isolated 0
+     4 cm: localized 26, paired 26, paired sham 3, any sham call 11, isolated 1
+     8 cm: localized 29, paired 28, paired sham 1, any sham call 12, isolated 0
+    12 cm: localized 11, paired 11, paired sham 1, any sham call 10, isolated 2
+  Combined counts
+     0 cm: localized 102/331, paired 100/331, paired sham 5/331, any sham call 28/331, isolated 11/331
+     4 cm: localized 80/331, paired 78/331, paired sham 8/331, any sham call 30/331, isolated 14/331
+     8 cm: localized 70/331, paired 69/331, paired sham 2/331, any sham call 31/331, isolated 11/331
+    12 cm: localized 17/331, paired 17/331, paired sham 2/331, any sham call 33/331, isolated 10/331
+
+Quadrature magnitude control
+
+Threshold includes separate ground, bearing and sham caps
+  Coop: 106 layouts, empty false 0, bearing false 0
+     0 cm: localized 23, paired 23, paired sham 0, any sham call 0, isolated 5
+     4 cm: localized 6, paired 6, paired sham 0, any sham call 0, isolated 5
+     8 cm: localized 12, paired 12, paired sham 0, any sham call 0, isolated 5
+    12 cm: localized 5, paired 5, paired sham 0, any sham call 0, isolated 2
+  Rocky: 115 layouts, empty false 0, bearing false 0
+     0 cm: localized 40, paired 40, paired sham 0, any sham call 0, isolated 0
+     4 cm: localized 0, paired 0, paired sham 0, any sham call 0, isolated 0
+     8 cm: localized 2, paired 2, paired sham 0, any sham call 0, isolated 4
+    12 cm: localized 1, paired 1, paired sham 0, any sham call 0, isolated 2
+  UnCoop: 110 layouts, empty false 0, bearing false 36
+     0 cm: localized 68, paired 41, paired sham 0, any sham call 36, isolated 34
+     4 cm: localized 49, paired 30, paired sham 0, any sham call 36, isolated 34
+     8 cm: localized 28, paired 28, paired sham 0, any sham call 36, isolated 31
+    12 cm: localized 6, paired 6, paired sham 0, any sham call 36, isolated 22
+  Combined counts
+     0 cm: localized 131/331, paired 104/331, paired sham 0/331, any sham call 36/331, isolated 39/331
+     4 cm: localized 55/331, paired 36/331, paired sham 0/331, any sham call 36/331, isolated 39/331
+     8 cm: localized 42/331, paired 42/331, paired sham 0/331, any sham call 36/331, isolated 40/331
+    12 cm: localized 12/331, paired 12/331, paired sham 0/331, any sham call 36/331, isolated 26/331

@@ -1,0 +1,30 @@
+
+receiver noise stress, motion variation 0x, receiver noise voltage 4x
+  A: full-power one tone; detrend only; false 14/64, target 27/64, retained 100.0%, median score change +0.33, AUROC 0.641
+  A: full-power one tone; detrend + iron; false 11/64, target 22/64, retained 78.3%, median score change +0.12, AUROC 0.563
+  B: shared-power one tone; detrend only; false 14/64, target 19/64, retained 100.0%, median score change +0.12, AUROC 0.559
+  B: shared-power one tone; detrend + iron; false 11/64, target 17/64, retained 78.3%, median score change -0.02, AUROC 0.503
+  C: shared-power five tones; detrend only; false 11/64, target 30/64, retained 100.0%, median score change +0.46, AUROC 0.630
+  C: shared-power five tones; detrend + iron; false 17/64, target 24/64, retained 73.2%, median score change +0.25, AUROC 0.598
+
+ordinary repeat variation, motion variation 1x, receiver noise voltage 1x
+  A: full-power one tone; detrend only; false 4/64, target 11/64, retained 100.0%, median score change +0.10, AUROC 0.652
+  A: full-power one tone; detrend + iron; false 6/64, target 12/64, retained 79.9%, median score change +0.08, AUROC 0.691
+  B: shared-power one tone; detrend only; false 3/64, target 11/64, retained 100.0%, median score change +0.11, AUROC 0.631
+  B: shared-power one tone; detrend + iron; false 7/64, target 12/64, retained 79.9%, median score change +0.09, AUROC 0.651
+  C: shared-power five tones; detrend only; false 5/64, target 14/64, retained 100.0%, median score change +0.44, AUROC 0.656
+  C: shared-power five tones; detrend + iron; false 5/64, target 14/64, retained 71.8%, median score change +0.37, AUROC 0.698
+
+ground and lift stress, motion variation 3x, receiver noise voltage 1x
+  A: full-power one tone; detrend only; false 10/64, target 7/64, retained 100.0%, median score change +0.04, AUROC 0.557
+  A: full-power one tone; detrend + iron; false 4/64, target 2/64, retained 81.1%, median score change +0.04, AUROC 0.614
+  B: shared-power one tone; detrend only; false 10/64, target 7/64, retained 100.0%, median score change +0.04, AUROC 0.557
+  B: shared-power one tone; detrend + iron; false 5/64, target 4/64, retained 81.1%, median score change +0.04, AUROC 0.599
+  C: shared-power five tones; detrend only; false 9/64, target 9/64, retained 100.0%, median score change +0.14, AUROC 0.552
+  C: shared-power five tones; detrend + iron; false 3/64, target 3/64, retained 73.7%, median score change +0.12, AUROC 0.636
+
+Blind whole-pass detector at ordinary variation, same layout seeds
+Soil false / iron false / isolated target hits / mixed hits
+  A: full-power one tone; 0/64 4/64 0/64 2/64; mixed hits without paired iron call 0/64
+  B: shared-power one tone; 0/64 4/64 0/64 2/64; mixed hits without paired iron call 0/64
+  C: shared-power five tones; 0/64 2/64 0/64 1/64; mixed hits without paired iron call 1/64

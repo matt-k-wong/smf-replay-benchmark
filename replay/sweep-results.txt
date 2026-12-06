@@ -1,0 +1,51 @@
+Alternate generator held-out scales
+Pre-DSP median component norm at target crossing, in micro-ohms
+  lift: soil change 994, target 232, iron 1302
+  rough interference: soil change 339, target 91, iron 722
+  saline patch: soil change 2822, target 69, iron 317
+  stable: soil change 504, target 102, iron 565
+
+per-frame, source calibration threshold 335.76916, false 9/96
+Original generator / held-out layouts
+  iron   false passes 2/48 (4.2%), false events 3
+  mixed  localized hits 0/48 (0.0%), extra events 3, peak-only hits 0/48
+  soil   false passes 2/48 (4.2%), false events 3
+  target localized hits 0/48 (0.0%), extra events 3, peak-only hits 0/48
+  Mixed hits without a localized call in paired iron-only pass: 0/48
+Alternate generator / transferred threshold
+  iron   false passes 0/48 (0.0%), false events 0
+  mixed  localized hits 0/48 (0.0%), extra events 0, peak-only hits 0/48
+  soil   false passes 0/48 (0.0%), false events 0
+  target localized hits 0/48 (0.0%), extra events 0, peak-only hits 0/48
+  Mixed hits without a localized call in paired iron-only pass: 0/48
+Alternate generator / separately calibrated threshold 58.57849, false 9/96
+  iron   false passes 17/48 (35.4%), false events 21
+  mixed  localized hits 2/48 (4.2%), extra events 18, peak-only hits 3/48
+         median onset relative to crossing -25.0 ms, peak error 2.1 cm
+  soil   false passes 8/48 (16.7%), false events 9
+  target localized hits 0/48 (0.0%), extra events 9, peak-only hits 0/48
+  Mixed hits without a localized call in paired iron-only pass: 1/48
+
+sweep model, source calibration threshold 63.65384, false 9/96
+Original generator / held-out layouts
+  iron   false passes 7/48 (14.6%), false events 9
+  mixed  localized hits 3/48 (6.2%), extra events 5, peak-only hits 3/48
+         median onset relative to crossing -30.0 ms, peak error 1.0 cm
+  soil   false passes 6/48 (12.5%), false events 8
+  target localized hits 3/48 (6.2%), extra events 5, peak-only hits 3/48
+         median onset relative to crossing -30.0 ms, peak error 1.0 cm
+  Mixed hits without a localized call in paired iron-only pass: 0/48
+Alternate generator / transferred threshold
+  iron   false passes 8/48 (16.7%), false events 15
+  mixed  localized hits 1/48 (2.1%), extra events 14, peak-only hits 1/48
+         median onset relative to crossing -10.0 ms, peak error 0.2 cm
+  soil   false passes 0/48 (0.0%), false events 0
+  target localized hits 0/48 (0.0%), extra events 0, peak-only hits 0/48
+  Mixed hits without a localized call in paired iron-only pass: 0/48
+Alternate generator / separately calibrated threshold 21.25622, false 9/96
+  iron   false passes 19/48 (39.6%), false events 26
+  mixed  localized hits 8/48 (16.7%), extra events 19, peak-only hits 8/48
+         median onset relative to crossing -45.0 ms, peak error 1.5 cm
+  soil   false passes 0/48 (0.0%), false events 0
+  target localized hits 0/48 (0.0%), extra events 0, peak-only hits 0/48
+  Mixed hits without a localized call in paired iron-only pass: 0/48

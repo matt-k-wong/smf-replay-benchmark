@@ -1,0 +1,49 @@
+Fixed ground score and separate ridge material decision.
+Bearing classifier fit and threshold use separate sweeps; each soil is held out in full.
+
+strength only
+  held-out soil Coop: ground/clutter 0/224, objects 74/109, 10cm objects 2/36, bearing 1/36
+  held-out soil Rocky: ground/clutter 0/198, objects 86/116, 10cm objects 16/38, bearing 11/36
+  held-out soil UnCoop: ground/clutter 0/224, objects 9/110, 10cm objects 0/38, bearing 0/36
+  combined soil holdout: ground/clutter 0/646, objects 169/335, 10cm objects 18/112, bearing 12/108
+  descriptive only, matched holdout bearing budget: ground/clutter 0/646, objects 166/335, 10cm objects 20/112, bearing 9/108
+
+quadrature
+  held-out soil Coop: ground/clutter 0/224, objects 20/109, 10cm objects 0/36, bearing 3/36
+  held-out soil Rocky: ground/clutter 22/198, objects 15/116, 10cm objects 6/38, bearing 6/36
+  held-out soil UnCoop: ground/clutter 37/224, objects 17/110, 10cm objects 5/38, bearing 0/36
+  combined soil holdout: ground/clutter 59/646, objects 52/335, 10cm objects 11/112, bearing 9/108
+  descriptive only, matched holdout bearing budget: ground/clutter 59/646, objects 70/335, 10cm objects 18/112, bearing 9/108
+  held-out soil + target 10Cent: ground/clutter 59/646, objects 16/111, 10cm objects 9/36, bearing 15/108
+  held-out soil + target 1Euro: ground/clutter 59/646, objects 1/114, 10cm objects 0/40, bearing 9/108
+  held-out soil + target RingPull: ground/clutter 59/646, objects 50/110, 10cm objects 17/36, bearing 7/108
+
+complex
+  held-out soil Coop: ground/clutter 0/224, objects 0/109, 10cm objects 0/36, bearing 12/36
+  held-out soil Rocky: ground/clutter 6/198, objects 3/116, 10cm objects 0/38, bearing 4/36
+  held-out soil UnCoop: ground/clutter 37/224, objects 9/110, 10cm objects 2/38, bearing 0/36
+  combined soil holdout: ground/clutter 43/646, objects 12/335, 10cm objects 2/112, bearing 16/108
+  descriptive only, matched holdout bearing budget: ground/clutter 40/646, objects 23/335, 10cm objects 6/112, bearing 9/108
+  held-out soil + target 10Cent: ground/clutter 43/646, objects 2/111, 10cm objects 0/36, bearing 12/108
+  held-out soil + target 1Euro: ground/clutter 37/646, objects 2/114, 10cm objects 0/40, bearing 9/108
+  held-out soil + target RingPull: ground/clutter 43/646, objects 4/110, 10cm objects 2/36, bearing 27/108
+
+complex history
+  held-out soil Coop: ground/clutter 0/224, objects 1/109, 10cm objects 1/36, bearing 4/36
+  held-out soil Rocky: ground/clutter 5/198, objects 12/116, 10cm objects 0/38, bearing 4/36
+  held-out soil UnCoop: ground/clutter 37/224, objects 26/110, 10cm objects 7/38, bearing 3/36
+  combined soil holdout: ground/clutter 42/646, objects 39/335, 10cm objects 8/112, bearing 11/108
+  descriptive only, matched holdout bearing budget: ground/clutter 41/646, objects 40/335, 10cm objects 8/112, bearing 9/108
+  held-out soil + target 10Cent: ground/clutter 42/646, objects 8/111, 10cm objects 1/36, bearing 16/108
+  held-out soil + target 1Euro: ground/clutter 39/646, objects 10/114, 10cm objects 0/40, bearing 5/108
+  held-out soil + target RingPull: ground/clutter 44/646, objects 14/110, 10cm objects 5/36, bearing 21/108
+
+quadrature and strength
+  held-out soil Coop: ground/clutter 0/224, objects 59/109, 10cm objects 0/36, bearing 1/36
+  held-out soil Rocky: ground/clutter 0/198, objects 62/116, 10cm objects 6/38, bearing 6/36
+  held-out soil UnCoop: ground/clutter 0/224, objects 3/110, 10cm objects 0/38, bearing 0/36
+  combined soil holdout: ground/clutter 0/646, objects 124/335, 10cm objects 6/112, bearing 7/108
+  descriptive only, matched holdout bearing budget: ground/clutter 0/646, objects 159/335, 10cm objects 15/112, bearing 9/108
+  held-out soil + target 10Cent: ground/clutter 0/646, objects 39/111, 10cm objects 0/36, bearing 8/108
+  held-out soil + target 1Euro: ground/clutter 0/646, objects 38/114, 10cm objects 1/40, bearing 5/108
+  held-out soil + target RingPull: ground/clutter 0/646, objects 49/110, 10cm objects 5/36, bearing 5/108

@@ -1,0 +1,27 @@
+Measured average tensor eigenvalue, mapped onto the five replay tones
+Minimum relative spectrum error to synthetic target family, shape only and shape plus real offset
+  coins/Fifty_Pence: 2.8% / 2.7%
+  coins/Five_Pence: 89.1% / 7.9%
+  coins/Five_Pence_2001: 3.3% / 3.2%
+  coins/One_Penny: 71.4% / 4.4%
+  coins/One_Penny_1988: 5.7% / 5.7%
+  coins/One_Pound: 6.9% / 6.9%
+  coins/Ten_Pence: 2.7% / 2.7%
+  coins/Ten_Pence_2016: 85.5% / 7.5%
+  coins/Twenty_Pence: 3.8% / 3.8%
+  coins/Two_Penny: 64.5% / 4.0%
+  coins/Two_Penny_1971: 5.5% / 5.5%
+  coins/Two_Pound: 5.7% / 5.6%
+  keys/key11: 3.7% / 3.7%
+  keys/key4: 92.0% / 7.7%
+  keys/key6: 6.8% / 6.8%
+  keys/key9: 91.2% / 9.9%
+  coins median: 5.7% / 5.0%
+  keys median: 49.0% / 7.2%
+
+Same classical detector and frozen threshold, full simulated ground
+Counts: soil false / iron false / isolated-object hits / mixed-object hits
+  synthetic, 1x amplitude: 3/48 3/48 0/48 0/48; mixed hits without paired iron call 0/48
+  measured coin shapes, 1x amplitude: 3/48 3/48 0/48 0/48; mixed hits without paired iron call 0/48
+  synthetic, 6x amplitude: 3/48 3/48 0/48 0/48; mixed hits without paired iron call 0/48
+  measured coin shapes, 6x amplitude: 3/48 3/48 0/48 0/48; mixed hits without paired iron call 0/48

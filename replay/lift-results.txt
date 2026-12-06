@@ -1,0 +1,26 @@
+Fit two directions from 128 ground-only sweeps on 64 layouts.
+Columns: soil false / iron false / isolated hits / mixed hits
+
+Subtraction 0; trained ground directions frozen; source threshold 92.11
+  Median modeled target retained: source 100.0%, transfer 100.0%
+  ordinary holdout: 0/64 5/64 0/64 0/64; mixed hits without paired iron call 0/64
+  strong lift, source threshold: 0/64 7/64 1/64 1/64; mixed hits without paired iron call 1/64
+  strong lift, local threshold: 0/64 5/64 0/64 0/64; mixed hits without paired iron call 0/64
+  second generator, source threshold: 10/48 10/48 0/48 0/48; mixed hits without paired iron call 0/48
+  second generator, local threshold: 3/48 4/48 0/48 0/48; mixed hits without paired iron call 0/48
+
+Subtraction 0.75; trained ground directions frozen; source threshold 13.27
+  Median modeled target retained: source 43.6%, transfer 46.8%
+  ordinary holdout: 0/64 15/64 2/64 5/64; mixed hits without paired iron call 2/64
+  strong lift, source threshold: 0/64 16/64 1/64 5/64; mixed hits without paired iron call 3/64
+  strong lift, local threshold: 0/64 10/64 1/64 3/64; mixed hits without paired iron call 2/64
+  second generator, source threshold: 18/48 20/48 3/48 2/48; mixed hits without paired iron call 0/48
+  second generator, local threshold: 3/48 4/48 0/48 0/48; mixed hits without paired iron call 0/48
+
+Subtraction 1; trained ground directions frozen; source threshold 38.18
+  Median modeled target retained: source 36.8%, transfer 40.9%
+  ordinary holdout: 0/64 3/64 1/64 1/64; mixed hits without paired iron call 1/64
+  strong lift, source threshold: 0/64 4/64 1/64 2/64; mixed hits without paired iron call 1/64
+  strong lift, local threshold: 0/64 4/64 1/64 2/64; mixed hits without paired iron call 1/64
+  second generator, source threshold: 0/48 0/48 0/48 0/48; mixed hits without paired iron call 0/48
+  second generator, local threshold: 2/48 2/48 0/48 0/48; mixed hits without paired iron call 0/48

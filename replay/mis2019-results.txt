@@ -1,0 +1,129 @@
+Archive 1669 HDF5 scans by soil {'Coop': 568, 'Rocky': 543, 'UnCoop': 558}
+Recorded tones: 4.77 kHz, 12.40 kHz, 18.12 kHz, 28.61 kHz, 49.59 kHz
+Analyzed 1669 scans across 9 soil/depth groups; median 1169 rows per scan.
+
+Empty-sweep ferrite-calibrated transimpedance. Each row summarizes individual passes.
+  Coop   n=62; background median 0.940; pass residual p50/p90 0.191/0.329; quadrature p50/p90 0.036/0.058; median position span x/y/z 60.8/6.1/2.3 cm
+  Rocky  n=50; background median 5.080; pass residual p50/p90 1.055/1.287; quadrature p50/p90 0.114/0.169; median position span x/y/z 74.3/9.0/2.9 cm
+  UnCoop n=62; background median 8.643; pass residual p50/p90 1.250/1.621; quadrature p50/p90 0.077/0.139; median position span x/y/z 102.0/6.0/2.8 cm
+
+Coins and ring-pulls against empty sweeps. Median over dependent pairs of the median and maximum X-bin difference.
+  Coop   10cm  empty median/peak 0.163/0.252; object median/peak 0.449/0.606; peak ratio 2.40x
+  Coop   5cm   empty median/peak 0.120/0.215; object median/peak 0.672/2.044; peak ratio 9.52x
+  Coop   Flush empty median/peak 0.144/0.238; object median/peak 2.783/6.122; peak ratio 25.68x
+  Rocky  10cm  empty median/peak 0.261/0.597; object median/peak 0.357/0.704; peak ratio 1.18x
+  Rocky  5cm   empty median/peak 0.274/0.627; object median/peak 0.388/0.747; peak ratio 1.19x
+  Rocky  Flush empty median/peak 0.340/0.689; object median/peak 0.606/5.419; peak ratio 7.87x
+  UnCoop 10cm  empty median/peak 0.589/1.054; object median/peak 0.601/1.138; peak ratio 1.08x
+  UnCoop 5cm   empty median/peak 0.519/1.088; object median/peak 2.022/2.800; peak ratio 2.57x
+  UnCoop Flush empty median/peak 0.516/1.013; object median/peak 5.239/6.028; peak ratio 5.95x
+
+Ball bearings, bullets, and mortars against empty sweeps. Median over dependent pairs of the median and maximum X-bin difference.
+  Coop   10cm  empty median/peak 0.163/0.252; object median/peak 0.929/1.133; peak ratio 4.50x
+  Coop   5cm   empty median/peak 0.120/0.215; object median/peak 1.607/5.407; peak ratio 25.17x
+  Coop   Flush empty median/peak 0.144/0.238; object median/peak 5.257/21.135; peak ratio 88.65x
+  Rocky  10cm  empty median/peak 0.261/0.597; object median/peak 0.445/0.875; peak ratio 1.47x
+  Rocky  5cm   empty median/peak 0.274/0.627; object median/peak 0.420/2.446; peak ratio 3.90x
+  Rocky  Flush empty median/peak 0.340/0.689; object median/peak 0.500/9.360; peak ratio 13.59x
+  UnCoop 10cm  empty median/peak 0.589/1.054; object median/peak 1.441/2.143; peak ratio 2.03x
+  UnCoop 5cm   empty median/peak 0.519/1.088; object median/peak 4.796/6.118; peak ratio 5.62x
+  UnCoop Flush empty median/peak 0.516/1.013; object median/peak 15.828/19.240; peak ratio 18.98x
+
+PMA2 and PMA3 against empty sweeps. Median over dependent pairs of the median and maximum X-bin difference.
+  Coop   10cm  empty median/peak 0.163/0.252; object median/peak 0.215/0.300; peak ratio 1.19x
+  Coop   5cm   empty median/peak 0.120/0.215; object median/peak 0.147/0.246; peak ratio 1.15x
+  Coop   Flush empty median/peak 0.144/0.238; object median/peak 0.299/0.685; peak ratio 2.87x
+  Rocky  10cm  empty median/peak 0.261/0.597; object median/peak 0.321/0.667; peak ratio 1.12x
+  Rocky  5cm   empty median/peak 0.274/0.627; object median/peak 0.469/0.808; peak ratio 1.29x
+  Rocky  Flush empty median/peak 0.340/0.689; object median/peak 0.346/0.744; peak ratio 1.08x
+  UnCoop 10cm  empty median/peak 0.589/1.054; object median/peak 0.708/1.304; peak ratio 1.24x
+  UnCoop 5cm   empty median/peak 0.519/1.088; object median/peak 0.724/1.292; peak ratio 1.19x
+  UnCoop Flush empty median/peak 0.516/1.013; object median/peak 0.670/1.193; peak ratio 1.18x
+
+Rocks and wood against empty sweeps. Median over dependent pairs of the median and maximum X-bin difference.
+  Coop   10cm  empty median/peak 0.163/0.252; object median/peak 0.153/0.255; peak ratio 1.01x
+  Coop   5cm   empty median/peak 0.120/0.215; object median/peak 0.130/0.221; peak ratio 1.03x
+  Coop   Flush empty median/peak 0.144/0.238; object median/peak 0.130/0.213; peak ratio 0.89x
+  Rocky  10cm  empty median/peak 0.261/0.597; object median/peak 0.341/0.683; peak ratio 1.14x
+  Rocky  5cm   empty median/peak 0.274/0.627; object median/peak 0.387/0.745; peak ratio 1.19x
+  Rocky  Flush empty median/peak 0.340/0.689; object median/peak 0.343/0.708; peak ratio 1.03x
+  UnCoop 10cm  empty median/peak 0.589/1.054; object median/peak 0.778/1.396; peak ratio 1.32x
+  UnCoop 5cm   empty median/peak 0.519/1.088; object median/peak 0.736/1.307; peak ratio 1.20x
+  UnCoop Flush empty median/peak 0.516/1.013; object median/peak 0.486/1.049; peak ratio 1.03x
+
+X of the maximum quadrature residual across repeats of one label. Values are median ± median absolute deviation.
+  Coop   Flush Empty 2±9 cm; 10Cent 10±4 cm; 1Euro 10±4 cm; RingPull 11±4 cm; BallBearing 8±7 cm; PMA2 9±12 cm; Rock1 6±7 cm
+  Coop   5cm   Empty 2±4 cm; 10Cent 9±1 cm; 1Euro 9±2 cm; RingPull 5±1 cm; BallBearing 10±6 cm; PMA2 2±6 cm; Rock1 1±2 cm
+  Coop   10cm  Empty -2±10 cm; 10Cent 4±1 cm; 1Euro 2±2 cm; RingPull 3±2 cm; BallBearing 1±3 cm; PMA2 -2±7 cm; Rock1 -5±7 cm
+  Rocky  Flush Empty 26±5 cm; 10Cent 9±5 cm; 1Euro 19±8 cm; RingPull 23±4 cm; BallBearing 17±7 cm; PMA2 10±4 cm; Rock1 28±9 cm
+  Rocky  5cm   Empty 24±9 cm; 10Cent 21±2 cm; 1Euro 21±11 cm; RingPull 17±5 cm; BallBearing 18±5 cm; PMA2 19±3 cm; Rock1 24±3 cm
+  Rocky  10cm  Empty 22±3 cm; 10Cent 18±4 cm; 1Euro 23±2 cm; RingPull 19±3 cm; BallBearing 23±3 cm; PMA2 19±2 cm
+  UnCoop Flush Empty -9±29 cm; 10Cent -2±1 cm; 1Euro -2±2 cm; RingPull -1±2 cm; BallBearing 2±6 cm; PMA2 -5±8 cm; Rock1 -9±19 cm
+  UnCoop 5cm   Empty 1±21 cm; 10Cent 3±2 cm; 1Euro 5±7 cm; RingPull 5±2 cm; BallBearing 6±3 cm; PMA2 2±4 cm; Rock1 3±8 cm
+  UnCoop 10cm  Empty 4±1 cm; 10Cent 4±2 cm; 1Euro 7±2 cm; RingPull 5±1 cm; BallBearing 6±2 cm; PMA2 8±13 cm; Rock1 3±9 cm
+
+Blind scan-level presence test, hold out one soil/depth group, all other soils
+  raw        overall false 77/646, coins/ring-pulls 229/335
+    coins/ring-pulls   229/335
+    ball/bullet/mortar 354/433
+    PMA2/PMA3          42/255
+    Coop   empty false 0/62, rock/wood false 0/162, coins/ring-pulls 60/109
+    Rocky  empty false 3/50, rock/wood false 5/148, coins/ring-pulls 75/116
+    UnCoop empty false 22/62, rock/wood false 47/162, coins/ring-pulls 94/110
+    Flush  false 20/210, coins/ring-pulls 112/112
+    5cm    false 34/228, coins/ring-pulls 92/111
+    10cm   false 23/208, coins/ring-pulls 25/112
+  quadrature overall false 74/646, coins/ring-pulls 335/335
+    coins/ring-pulls   335/335
+    ball/bullet/mortar 433/433
+    PMA2/PMA3          132/255
+    Coop   empty false 0/62, rock/wood false 2/162, coins/ring-pulls 109/109
+    Rocky  empty false 12/50, rock/wood false 50/148, coins/ring-pulls 116/116
+    UnCoop empty false 3/62, rock/wood false 7/162, coins/ring-pulls 110/110
+    Flush  false 26/210, coins/ring-pulls 112/112
+    5cm    false 25/228, coins/ring-pulls 111/111
+    10cm   false 23/208, coins/ring-pulls 112/112
+
+Blind scan-level presence test, hold out one entire soil
+  raw        overall false 123/646, coins/ring-pulls 232/335
+    coins/ring-pulls   232/335
+    ball/bullet/mortar 361/433
+    PMA2/PMA3          62/255
+    Coop   empty false 0/62, rock/wood false 0/162, coins/ring-pulls 59/109
+    Rocky  empty false 2/50, rock/wood false 4/148, coins/ring-pulls 74/116
+    UnCoop empty false 31/62, rock/wood false 86/162, coins/ring-pulls 99/110
+    Flush  false 27/210, coins/ring-pulls 112/112
+    5cm    false 55/228, coins/ring-pulls 91/111
+    10cm   false 41/208, coins/ring-pulls 29/112
+  quadrature overall false 148/646, coins/ring-pulls 333/335
+    coins/ring-pulls   333/335
+    ball/bullet/mortar 433/433
+    PMA2/PMA3          146/255
+    Coop   empty false 0/62, rock/wood false 1/162, coins/ring-pulls 109/109
+    Rocky  empty false 24/50, rock/wood false 114/148, coins/ring-pulls 116/116
+    UnCoop empty false 3/62, rock/wood false 6/162, coins/ring-pulls 108/110
+    Flush  false 52/210, coins/ring-pulls 112/112
+    5cm    false 53/228, coins/ring-pulls 111/111
+    10cm   false 43/208, coins/ring-pulls 110/112
+
+Blind scan-level presence test, hold out one depth, same soil only
+  raw        overall false 75/646, coins/ring-pulls 266/335
+    coins/ring-pulls   266/335
+    ball/bullet/mortar 389/433
+    PMA2/PMA3          63/255
+    Coop   empty false 9/62, rock/wood false 18/162, coins/ring-pulls 104/109
+    Rocky  empty false 4/50, rock/wood false 19/148, coins/ring-pulls 82/116
+    UnCoop empty false 8/62, rock/wood false 17/162, coins/ring-pulls 80/110
+    Flush  false 28/210, coins/ring-pulls 112/112
+    5cm    false 27/228, coins/ring-pulls 108/111
+    10cm   false 20/208, coins/ring-pulls 46/112
+  quadrature overall false 79/646, coins/ring-pulls 335/335
+    coins/ring-pulls   335/335
+    ball/bullet/mortar 433/433
+    PMA2/PMA3          161/255
+    Coop   empty false 7/62, rock/wood false 23/162, coins/ring-pulls 109/109
+    Rocky  empty false 3/50, rock/wood false 18/148, coins/ring-pulls 116/116
+    UnCoop empty false 9/62, rock/wood false 19/162, coins/ring-pulls 110/110
+    Flush  false 22/210, coins/ring-pulls 112/112
+    5cm    false 26/228, coins/ring-pulls 111/111
+    10cm   false 31/208, coins/ring-pulls 112/112

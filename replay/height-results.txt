@@ -1,0 +1,22 @@
+
+Dipole generator with strong lift. Height derivatives per metre -20.99+0.86j, -20.09+1.65j, -18.78+2.44j, -17.22+3.03j, -11.34+3.75j
+Counts: soil false / iron false / isolated hits / mixed hits
+  baseline; threshold 54.45; cal 0/64 6/64 0/64 1/64; test 1/64 4/64 1/64 1/64; mixed hits without paired iron call 0/64
+  exact height; threshold 54.93; cal 0/64 6/64 0/64 2/64; test 0/64 3/64 0/64 1/64; mixed hits without paired iron call 0/64
+  1 mm jitter, 1 mm drift, 20 ms delay; threshold 54.76; cal 0/64 6/64 0/64 1/64; test 1/64 3/64 0/64 1/64; mixed hits without paired iron call 0/64
+  4 mm jitter, 3 mm drift, 50 ms delay; threshold 63.66; cal 1/64 6/64 0/64 1/64; test 1/64 3/64 1/64 2/64; mixed hits without paired iron call 0/64
+  exact ground; threshold 55.55; cal 0/64 6/64 0/64 2/64; test 0/64 2/64 1/64 1/64; mixed hits without paired iron call 0/64
+
+Gaussian-envelope generator. Height derivatives per metre -7.52+0.00j, -7.47-0.02j, -7.44-0.03j, -7.43-0.02j, -7.38-0.04j
+Counts: soil false / iron false / isolated hits / mixed hits
+  baseline; threshold 133.2; cal 4/48 4/48 2/48 2/48; test 7/48 8/48 1/48 1/48; mixed hits without paired iron call 0/48
+  exact height; threshold 50.5; cal 3/48 4/48 2/48 1/48; test 4/48 6/48 1/48 1/48; mixed hits without paired iron call 0/48
+  1 mm jitter, 1 mm drift, 20 ms delay; threshold 59.46; cal 4/48 4/48 2/48 2/48; test 6/48 8/48 1/48 2/48; mixed hits without paired iron call 1/48
+  4 mm jitter, 3 mm drift, 50 ms delay; threshold 114.7; cal 4/48 4/48 0/48 3/48; test 9/48 6/48 0/48 1/48; mixed hits without paired iron call 1/48
+  exact ground; threshold 48.24; cal 0/48 4/48 0/48 0/48; test 0/48 4/48 0/48 0/48; mixed hits without paired iron call 0/48
+
+Dipole generator with strong lift, exact-ground diagnostic with soil-only calibration
+  soil-only threshold 5.21; test 7/64 45/64 12/64 25/64; mixed hits without paired iron call 11/64
+
+Gaussian-envelope generator, exact-ground diagnostic with soil-only calibration
+  soil-only threshold 4.305; test 3/48 43/48 10/48 26/48; mixed hits without paired iron call 12/48
